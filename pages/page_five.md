@@ -3,7 +3,7 @@
 ## What does AI change?
 
 A few years ago, AI-generated voices were so unrealistic that any family member would have recognised it. But AI is improving so fast that the results are now frighteningly similar to the real voice. Now a scammer can imitate a real person and let the voice say exactly what fits the story.
-This is not just a theoretical risk. Many presenters have already experienced that their voice was used in videos without their consent [Der Spiegel](https://www.spiegel.de/netzwelt/deepfakes-wie-tv-moderatoren-zu-werbemarionetten-von-betruegern-werden-a-2232ebc0-1995-4470-9ecd-48d56503336d) There is also resistance from voice actors, who in some cases have to sign in their contracts that their voices may be used to train AI [Frankfurter Allgemeine Zeitung, 2026](https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/netflix-zwingt-deutsche-synchronsprecher-zum-ki-training-widerstand-waechst-accg-201730772.html) Both examples show how little control people have over their own voice.
+This is not just a theoretical risk. Many presenters have already experienced that their voice was used in videos without their consent [Der Spiegel](https://www.spiegel.de/netzwelt/deepfakes-wie-tv-moderatoren-zu-werbemarionetten-von-betruegern-werden-a-2232ebc0-1995-4470-9ecd-48d56503336d) There is also resistance from voice actors, who in some cases have to sign in their contracts that their voices may be used to train AI [Frankfurter Allgemeine Zeitung, 2026](https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/netflix-zwingt-deutsche-synchronsprecher-zum-ki-training-widerstand-waechst-accg-201730772.html) Both examples show how little control people have over their own voice, especially when there is a lot of material of your voice on the internet, that can be possibly used by hackers. 
 
 ## How could we stop it, and what else would change?
 
@@ -15,4 +15,5 @@ A second solution depends less on international cooperation and less on the deci
 ### References
 
 Breithut, J. (2023, September 24). Deepfakes: Wie TV-Moderatoren zu Werbemarionetten von Betrügern werden [Deepfakes: How TV presenters become advertising puppets for fraudsters]. DER SPIEGEL.  [link to website](https://www.spiegel.de/netzwelt/deepfakes-wie-tv-moderatoren-zu-werbemarionetten-von-betruegern-werden-a-2232ebc0-1995-4470-9ecd-48d56503336d)
+
 Seewald, J. (2026, December 1). Netflix zwingt deutsche Synchronsprecher zum KI-Training – Widerstand wächst [Netflix forces German voice actors into AI training – resistance grows]. Frankfurter Allgemeine Zeitung. [link to website](https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/netflix-zwingt-deutsche-synchronsprecher-zum-ki-training-widerstand-waechst-accg-201730772.html)

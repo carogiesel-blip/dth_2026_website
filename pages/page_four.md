@@ -16,5 +16,6 @@ In theory, the EU has a code of practice for dealing with AI-generated content [
 ### References
 
 European Commission. (2026, October 12). Verhaltenskodex für die Transparenz von KI-generierten Inhalten [Code of practice on the transparency of AI-generated content]. Retrieved December 2, 2026, from [link to website](https://digital-strategy.ec.europa.eu/de/policies/code-practice-ai-generated-content)
+
 Ingeniøren. (2024, September 6). Grin bare af falske robotopkald – om lidt lyder de præcis som dine venner [Just laugh at fake robocalls – soon they will sound exactly like your friends]. [link to website](https://ing.dk/artikel/grin-bare-af-falske-robotopkald-om-lidt-lyder-de-praecis-som-dine-venner )
 
