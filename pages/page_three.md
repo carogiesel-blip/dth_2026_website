@@ -18,7 +18,7 @@ Zotero began with funding from the Mellon Foundation, the Institute of Museum an
 
 I would rely on Zotero for a thesis, because it is active, non-profit and funded. I could also leave it, since it exports to formats like BibTeX and RIS (Wikipedia contributors, n.d.). Still, it would be bad if the system broke during my research, because all my sources are stored there and my research depends on them.
 
-### Sources
+### References
 
 Wikipedia contributors. (n.d.). Zotero. Wikipedia. Retrieved November 10, 2026, from [link to website](https://en.wikipedia.org/wiki/Zotero)
 

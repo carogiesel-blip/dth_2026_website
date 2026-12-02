@@ -16,7 +16,7 @@ The second advantage is flexibility. Companies can react quickly to new requirem
 
 The third advantage is a diverse community. Open source comes from the idea of free science: sharing knowledge to reach the best possible result. Even the best developers only work from their own standpoint, so many good ideas and perspectives are lost, while people from different backgrounds can add theirs. For users, the community means learning from others and passing on their own knowledge, and working on a project together can be a connecting hobby. For providers, open source attracts technical talent, including people who at first only take part privately.
 
-### Sources
+### References
 
 Heron, M., Hanson, V. L., & Ricketts, I. (2013). Open source and accessibility: Advantages and limitations. Journal of Interaction Science, 1, Article 2. [link to website](https://doi.org/10.1186/2194-0827-1-2)
 

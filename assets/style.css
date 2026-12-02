@@ -236,3 +236,8 @@ main img {
 #page_two h3 { color: var(--light-blue); }
 #page_one h3 { color: var(--light-blue); }
 #page_three h3 { color: var(--light-blue); }
+
+#totalCount {
+  align-self: center;
+  margin: 0;
+}
